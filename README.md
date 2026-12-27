@@ -22,6 +22,8 @@ I'm a final-year CSE student at Leading University, Bangladesh, with interests i
 
 | Project | Description |
 | --- | --- |
+| [Aca-ivo](https://aca-ivo.vercel.app/) | A website I built to provide academic, research, and technical support for international students. |
+| [Painting with Passion](https://paintingwithpassion.vercel.app/) | An interactive artist portfolio and gallery website I developed to showcase artwork and support customer orders. |
 | [Quiz App](https://github.com/the-mrovi/Quiz_App) | A Flutter quiz application with question screens, answer tracking, results, and a restart feature. |
 | [Flutter Coursework](https://github.com/the-mrovi/120_FA_10) | Mobile application development practice using Flutter and Dart. |
 
