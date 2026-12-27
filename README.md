@@ -1,16 +1,30 @@
-## Hi there 👋
+# Md. Mahbubur Rahman Ovi
 
-<!--
-**the-mrovi/the-mrovi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Computer Science & Engineering · Artificial Intelligence · Software Development**
 
-Here are some ideas to get you started:
+I'm a final-year CSE student at Leading University, Bangladesh, with interests in applied machine learning, human–AI interaction, and practical software development. I enjoy exploring research questions, building prototypes, and learning through hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research interests
+
+- **Human–AI interaction:** Adaptive AI systems that support research ideation, including my ongoing work on Ideon.
+- **Applied research:** Antimicrobial resistance (AMR), an ongoing thesis topic.
+- **Emerging interests:** Low-resource natural language processing and Edge AI.
+
+## Technical skills
+
+| Area | Tools & technologies |
+| --- | --- |
+| Machine learning and data analysis | Python, pandas, scikit-learn |
+| Mobile development | Dart, Flutter |
+| Development workflow | Git, GitHub |
+
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [Quiz App](https://github.com/the-mrovi/Quiz_App) | A Flutter quiz application with question screens, answer tracking, results, and a restart feature. |
+| [Flutter Coursework](https://github.com/the-mrovi/120_FA_10) | Mobile application development practice using Flutter and Dart. |
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/md-mahbubur-rahman-ovi-bb33a4431)
